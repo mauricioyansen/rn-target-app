@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "target",
+    "slug": "target",
+    "scheme": "target",
+    "version": "1.0.0",
+    "android": {
+      "package": "com.yansen.target",
+      "edgeToEdgeEnabled": true,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#3d44cd"
+      }
+    },
+    "ios": {
+      "bundleIdentifier": "com.yansen.target",
+      "icon": "./assets/adaptive-icon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font"
+    ]
+  }
+}
