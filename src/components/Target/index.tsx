@@ -8,7 +8,7 @@ import {
 import { styles } from "./styles";
 
 export type TargetProps = {
-  id?: string;
+  id: string;
   name: string;
   percentage: string;
   current: string;
